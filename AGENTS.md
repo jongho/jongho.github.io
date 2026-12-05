@@ -1,6 +1,6 @@
 ## Writing Blog Posts
 
-When writing or revising Korean blog posts under `src/content/blog/`, always apply the following skills/guidelines in this exact order:
+When writing or revising Korean blog posts under `src/content/posts/`, always apply the following skills/guidelines in this exact order:
 
 1. `humanizer` — detect and remove AI-generated Korean writing patterns while preserving the original meaning and tone.
 2. `fluent-korean` — refine sentence completeness, particles/endings, clarity, and natural Korean structure.
