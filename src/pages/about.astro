@@ -1,0 +1,48 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { AUTHOR, LINKS, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="ko">
+	<head>
+		<BaseHead title={`소개 - ${SITE_TITLE}`} description={AUTHOR.bio} />
+		<style>
+			.profile {
+				text-align: center;
+			}
+			.profile img {
+				width: 160px;
+				height: 160px;
+				border-radius: 50%;
+			}
+			.links {
+				display: flex;
+				justify-content: center;
+				gap: 1em;
+				list-style: none;
+				padding: 0;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<section class="profile">
+				<img src={AUTHOR.avatar} alt="" />
+				<h1>{AUTHOR.name}</h1>
+				<p>{AUTHOR.bio}</p>
+				<ul class="links">
+					{LINKS.map((link) => (
+						<li>
+							<a href={link.url}>{link.label}</a>
+						</li>
+					))}
+				</ul>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
