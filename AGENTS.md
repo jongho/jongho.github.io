@@ -5,6 +5,8 @@ When writing or revising Korean blog posts under `src/content/posts/`, always ap
 1. `humanizer` — detect and remove AI-generated Korean writing patterns while preserving the original meaning and tone.
 2. `fluent-korean` — refine sentence completeness, particles/endings, clarity, and natural Korean structure.
 
+Write in a concise, direct Korean plain style (`~다`, 평어) matching the author's technical note voice—short sentences, minimal fluff, and practical examples/references.
+
 ## Development
 
 When starting the dev server, use background mode:
